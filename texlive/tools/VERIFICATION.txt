@@ -8,7 +8,7 @@ Package can be verified like this:
 
 1. Go to
 
-   url: https://texlive.info/tlnet-archive/2026/11/02/tlnet/install-tl.zip
+   url: https://texlive.info/tlnet-archive/2026/12/03/tlnet/install-tl.zip
 
    to download the zip file `install-tl.zip`.
 
@@ -16,7 +16,7 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum: d2ec1caca712e1c980acf9ecb34c8a4c33513badc2f331a0598c1d602160f34f
+   checksum: c3edd5f396e1bc82fc8639b6290be71b81096e21a68e38340aca3b239c93533d
 
 File 'license.txt' is obtained from:
    https://www.tug.org/texlive/LICENSE.TL
